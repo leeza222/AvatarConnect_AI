@@ -1,0 +1,17 @@
+# Core LiveKit dependencies
+livekit
+livekit-agents
+livekit-plugins-google
+livekit-plugins-noise-cancellation
+
+# Avatar services
+livekit-plugins-anam
+livekit-plugins-bey
+
+# Web server
+flask
+python-dotenv
+werkzeug
+
+# Additional utilities
+asyncio
